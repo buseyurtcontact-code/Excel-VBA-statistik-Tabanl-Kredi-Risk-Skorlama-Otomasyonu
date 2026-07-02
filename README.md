@@ -1,0 +1,1 @@
+# Excel-VBA-statistik-Tabanl-Kredi-Risk-Skorlama-Otomasyonu

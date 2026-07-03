@@ -1,4 +1,4 @@
-💳 Kredi Risk Skoru Hesaplama (Excel + VBA)
+💳 Basit Kredi Risk Skoru Hesaplama (Excel + VBA)
 
 Kaggle üzerinden alınan bir kredi risk veri seti kullanılarak geliştirilmiş, çoklu doğrusal regresyon tabanlı bir kredi risk skorlama modeli. Model, Excel'in Veri Çözümleme eklentisiyle üretilmiş ve sonuçları bir VBA UserForm arayüzü aracılığıyla şube çalışanının kullanımına sunulmuştur. Kullanıcı yaş, aylık gelir ve talep edilen borç miktarını girer; sistem anlık olarak temerrüt (ödeyememe) riskini hesaplayıp krediyi onaylar ya da reddeder.
 
